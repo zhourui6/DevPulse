@@ -1,33 +1,46 @@
 # DevPulse · GitHub 与 Gitee 账号管理工具
 
-DevPulse 是 [@zhourui6](https://github.com/zhourui6) 开发的 Windows 桌面客户端。你可以在一个窗口里连接 GitHub 和 Gitee 账号，核对当前登录身份，查找两个平台上的代码仓库，查看本地改动并提交代码。
+在一个 Windows 窗口里查看 GitHub 和 Gitee 仓库。打开本地项目，左右对照每一行改动，选好文件再提交。**本地提交不会自动推送。**
 
-[下载 Windows x64 客户端](https://github.com/zhourui6/DevPulse/releases/latest) · [查看历次发布](https://github.com/zhourui6/DevPulse/releases) · [原作者 @zhourui6](https://github.com/zhourui6)
+<a href="https://github.com/zhourui6/DevPulse/releases/download/v0.7.90/DevPulse-0.7.90-win-x64.zip"><img src="assets/download.svg" alt="直接下载 DevPulse 0.7.90 Windows x64 压缩包" width="254" height="48" align="middle"></a>　[最新版本与更新说明](https://github.com/zhourui6/DevPulse/releases/latest)　·　[作者 @zhourui6](https://github.com/zhourui6)
 
-## 怎么在 Windows 上同时管理 GitHub 和 Gitee 账号？
+![DevPulse 工作首页，松间笔记项目有两个文件变更，可直接查看并保存改动](assets/home.png)
 
-1. 下载并解压完整压缩包，打开 DevPulse.exe。
-2. 进入「账号与设置」。如果 GitHub 显示「待配置」，先填入已启用设备授权的 GitHub App 的应用编号（Client ID）并保存。点击连接后，在 GitHub 官方页面输入设备码并授权。
-3. 在同一页连接 Gitee，按提示填写 Gitee 私人令牌。分别展开「GitHub 已授权仓库」和「Gitee 自有仓库」，核对账号和仓库名。
-4. 在「我的项目」导入本地项目，进入「代码管理」查看文件差异、暂存、提交和推送。
+## 改了两个文件，这次只想提交一个
 
-## 使用前常见问题
+笔记设置已经改好，使用说明还没写完。在「代码管理」里，点击 `settings.js` 旁的「暂存」，写好说明，核对清单后提交。`tips.md` 会留在工作区，下次接着写。
 
-**只想管理本地 Git 项目，也要连接平台账号吗？**
+![在 0.7.90 中查看差异、暂存一个文件、填写说明、核对清单并提交，另一个文件仍未暂存](assets/commit.gif)
 
-本地查看差异和提交可以独立使用。推送前请核对远端地址和目标分支，Git 的推送凭据与客户端的平台授权分别管理。
+[查看静态差异图](assets/diff.png)　·　选错文件时，点「取消暂存」即可保留改动并移出本次提交。
 
-**连上 GitHub 后为什么只看到部分仓库？**
+## 第一次使用
 
-先核对当前 GitHub 用户和 GitHub App 获准访问的仓库范围。Gitee 的自有仓库在单独的列表中查看。
+1. **解压后打开。** 完整解压 ZIP，保留同目录的文件夹，运行 `DevPulse.exe`。本地代码管理需要 [Git for Windows](https://git-scm.com/download/win)。
+2. **先试一个本地项目。** 在「我的项目」导入已有 Git 仓库，进入「代码管理」查看文件差异。只在本机查看和提交可以跳过账号连接。
+3. **按需连接平台。** 打开「账号与设置」，分别连接 GitHub 和 Gitee。展开「GitHub 已授权仓库」或「Gitee 自有仓库」，核对登录身份和项目。
 
-**能在同一平台保存多个账号并一键切换吗？**
+![账号与设置页面中的 GitHub 和 Gitee 连接入口，以及可选的 AI 模型设置](assets/accounts.png)
 
-当前版本支持分别连接 GitHub 和 Gitee，暂不提供同一平台多个账号之间的一键切换。
+<details>
+<summary><strong>怎样连接 GitHub 或 Gitee？</strong></summary>
 
-## 官方来源
+- **GitHub**　如果显示「待配置」，先保存已启用设备授权的 GitHub App 应用编号（Client ID）。点击连接后，在 GitHub 官方页面输入设备码并授权。只看到部分仓库时，请核对当前账号和应用获准访问的仓库范围。
+- **Gitee**　在客户端按提示填写 Gitee 私人令牌。请勿把令牌写入项目文件或公开留言。
+- 当前支持分别连接两个平台，暂不支持在同一平台的多个账号之间一键切换。
 
-项目地址为 https://github.com/zhourui6/DevPulse 。本仓库提供 Windows 客户端下载、更新和许可说明。
+</details>
+
+<details>
+<summary><strong>提交后，为什么网页上还看不到改动？</strong></summary>
+
+本地提交只创建一个本机版本。要更新线上仓库，请先确认远端地址和目标分支，再推送。Git 推送凭据与客户端的平台授权分别管理。
+
+</details>
+
+[下载 Windows x64 版](https://github.com/zhourui6/DevPulse/releases/download/v0.7.90/DevPulse-0.7.90-win-x64.zip)　·　[历次发布](https://github.com/zhourui6/DevPulse/releases)　·　[官方仓库](https://github.com/zhourui6/DevPulse)
+
+本仓库提供 Windows 客户端下载、更新和许可说明。截图与动图取自 0.7.90 版和独立的本地 Git 测试仓库。
 
 ## 版权与使用许可
 
