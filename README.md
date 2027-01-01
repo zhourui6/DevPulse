@@ -2,7 +2,7 @@
 
 在一个 Windows 窗口里查看 GitHub 和 Gitee 仓库。打开本地项目，左右对照每一行改动，选好文件再提交。**本地提交不会自动推送。**
 
-<a href="https://github.com/zhourui6/DevPulse/releases/download/v0.7.90/DevPulse-0.7.90-win-x64.zip"><img src="assets/download.svg" alt="直接下载 DevPulse 0.7.90 Windows x64 压缩包" width="254" height="48" align="middle"></a>　[最新版本与更新说明](https://github.com/zhourui6/DevPulse/releases/latest)　·　[作者 @zhourui6](https://github.com/zhourui6)
+<a href="https://github.com/zhourui6/DevPulse/releases/download/v0.7.105/DevPulse-0.7.105-win-x64.zip"><img src="assets/download.svg" alt="直接下载 DevPulse 0.7.105 Windows x64 压缩包" width="254" height="48" align="middle"></a>　[最新版本与更新说明](https://github.com/zhourui6/DevPulse/releases/latest)　·　[作者 @zhourui6](https://github.com/zhourui6)
 
 ![DevPulse 工作首页，松间笔记项目有两个文件变更，可直接查看并保存改动](assets/home.png)
 
@@ -38,7 +38,7 @@
 
 </details>
 
-[下载 Windows x64 版](https://github.com/zhourui6/DevPulse/releases/download/v0.7.90/DevPulse-0.7.90-win-x64.zip)　·　[历次发布](https://github.com/zhourui6/DevPulse/releases)　·　[官方仓库](https://github.com/zhourui6/DevPulse)
+[下载 Windows x64 版](https://github.com/zhourui6/DevPulse/releases/download/v0.7.105/DevPulse-0.7.105-win-x64.zip)　·　[历次发布](https://github.com/zhourui6/DevPulse/releases)　·　[官方仓库](https://github.com/zhourui6/DevPulse)
 
 本仓库提供 Windows 客户端下载、更新和许可说明。截图与动图取自 0.7.90 版和独立的本地 Git 测试仓库。
 
